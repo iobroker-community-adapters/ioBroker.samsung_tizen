@@ -120,6 +120,7 @@
     "loglevel": "info",
     "tier": 2,
     "mode": "daemon",
+    "declareUsedResources": false,
     "messagebox": true,
     "supportedMessages": {
       "custom": true,

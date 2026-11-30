@@ -121,6 +121,7 @@ The tab "Remote control" of the settings shows a remote control: power, Wake-on-
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (GermanBluefox) The port of the TV (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
 - (Gaspode69) Fixed app discovery on TVs that cannot handle concurrent REST requests
 - (GermanBluefox) The pairing token is no longer written to the log (startup config, websocket URL, getToken)
 
