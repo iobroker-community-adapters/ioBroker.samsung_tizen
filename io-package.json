@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "samsung_tizen",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "news": {
+      "2.2.1": {
+        "en": "The port of the TV (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)\nFixed app discovery on TVs that cannot handle concurrent REST requests\nThe pairing token is no longer written to the log (startup config, websocket URL, getToken)",
+        "de": "JS-Controller 8 listet den TV-Port (`native.port`) nicht mehr als Instanz-Port auf (`common.declareUsedResources: false`)\nApp-Erkennung auf Fernsehern ohne gleichzeitige REST-Anfragen behoben\nDas Pairing-Token steht nicht mehr im Log (Startkonfiguration, Websocket-URL, GetToken)",
+        "ru": "Порт телевизора (`native.port`) больше не указан js-controller 8 как порт, используемый экземпляром (`common.declareUsedResources: false`)\nИсправлено обнаружение приложений на телевизорах, которые не могут обрабатывать параллельные запросы REST\nТокен сопряжения больше не записывается в журнал (конфигурация запуска, URL-адрес веб-сокета, GetToken)",
+        "pt": "A porta da TV (`native.port`) não é mais listada pelo js-controller 8 como a porta usada pela instância (`common.declareusedResources: false`)\nDescoberta fixa de apps em TVs que não atendem a solicitações REST\nO token de emparelhamento não é mais gravado no log (startup, URL do websocket, getToken)",
+        "nl": "De poort van de tv (`native.port`) wordt door js-controller 8 niet langer vermeld als poort die door de instantie wordt gebruikt (`common.declareUsedResources: false`)\nApp-detectie opgelost op tv's die niet kunnen omgaan met gelijktijdige REST-aanvragen\nHet koppelingstoken wordt niet langer naar het logboek geschreven (opstartconfiguratie, websocket-URL, getToken)",
+        "fr": "Le port du téléviseur (« native.port ») n'est plus répertorié par js-controller 8 comme port utilisé par l'instance (« common.DeclarUsedResources : false »)\nCorrection d'une appli qui ne gérait pas les requêtes REST simultanées sur les TV\nLe jeton de couplage n'est plus écrit dans le log (configuration de démarrage, URL Websocket, GetToken)",
+        "it": "La porta della TV (`native.port`) non è più elencata da js-controller 8 come porta usata dall'istanza (`common.declareUsedResources: false`)\nRisolto il problema con app su TV che non gestivano richieste REST\nIl pairing token non è più scritto nel log (startup config, websocket URL, getToken)",
+        "es": "El puerto de la TV (`native.port`) ya no aparece en js-controller 8 como puerto utilizado por la instancia (`common.declareUsedResources: false`)\nSe corrigió el descubrimiento de apps en los televisores que no podían procesar REST\nEl token de emparejamiento ya no se escribe en el registro (startup config, websocket URL, getToken)",
+        "pl": "Port telewizora (`native.port`) nie jest już wymieniany przez js-controller 8 jako port używany przez instancję (`common.declareUsedResources: false ')\nNaprawiono wykrywanie aplikacji na telewizorach, które nie obsługują jednoczesnych żądań REST\nToken parowania nie jest już zapisywany w dzienniku (konfiguracja startowa, adres URL websocket, getToken)",
+        "uk": "Порт телевізора (`native.port`) більше не вказано js-контролером 8 як порт, який використовується екземпляром (`common.declareusedResources: false`)\nВиправлено виявлення додатків на телевізорах, які не можуть обробляти одночасні запити REST\nТокен сполучення більше не записується в журнал (конфігурація запуску, URL-адреса веб-сокета, getToken)",
+        "zh-cn": "js-controller 8 不再将电视端口（`native.port`）列为实例使用的端口（`common.DeclareUsedResources: false`）\n修复了电视上无法处理并发 REST 请求的应用程序发现问题\n配对令牌不再写入日志（启动配置、websocket URL、getToken）"
+      },
       "2.2.0": {
         "en": "Fixed the README structure (changelog section) (#321)\nAdded the message \"help\": a description of all messages and states for AI agents (e.g. pi-agent), and `common.supportedMessages.help`",
         "de": "Die README-Struktur (Changelog) korrigiert (#321)\nNachricht „help“ hinzugefügt: alle Meldungen und Status für KI-Agenten (z. B. pi-agent) und `common.supportedMessages.Help`",
