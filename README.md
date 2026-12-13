@@ -84,8 +84,10 @@ Wake-on-LAN can be deactivated with the value "0".
 
 ### 1.6. TV state polling
 
+The power state is read from the REST API of the TV (`PowerState` in `http://<ip>:8001/api/v2/`, `on` or `standby`) - that is what newer TVs report and what the setup assistant shows. The polling port below is only checked for older TVs that do not report `PowerState`. The state is asked once at the start of the instance and then every polling interval.
+
 #### Polling Port
-The port used to query the power state.
+The port checked to query the power state of older TVs that do not report `PowerState`.
 
 Default: 9110
 
@@ -130,6 +132,8 @@ The remote scales with the size of the widget. It talks to the instance only, li
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (Gaspode69) Added Amazon Music to the known Samsung TV apps
+- (GermanBluefox) Fixed: `powerOn` stayed `false` on TVs that do not open the polling port; the power state is now read from the REST API of the TV (`PowerState`) and the polling port is only checked for older TVs. The state is also asked right at the start of the instance (#348)
 - (GermanBluefox) Added: the remote control is also a web component (`<iob-samsung-tizen-remote>`) for Aura, vis-2 and the device manager, with the instance, the look and which parts to show as settings (#332)
 
 ### 2.2.1 (2026-12-04)
