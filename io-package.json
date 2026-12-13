@@ -127,6 +127,30 @@
     "adminUI": {
       "config": "json"
     },
+    "webComponents": [
+      {
+        "manifest": "webcomponents/samsung-remote.json",
+        "tag": "iob-samsung-tizen-remote",
+        "name": {
+          "en": "TV remote control",
+          "de": "TV-Fernbedienung",
+          "ru": "Пульт ДУ телевизора",
+          "pt": "Controlo remoto da TV",
+          "nl": "Afstandsbediening tv",
+          "fr": "Télécommande TV",
+          "it": "Telecomando TV",
+          "es": "Mando a distancia de la TV",
+          "pl": "Pilot do telewizora",
+          "uk": "Пульт керування телевізором",
+          "zh-cn": "电视遥控器"
+        },
+        "icon": "../samsung.png",
+        "size": {
+          "width": 280,
+          "height": 780
+        }
+      }
+    ],
     "enabled": true,
     "extIcon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.samsung_tizen/master/admin/samsung.png",
     "readme": "https://github.com/iobroker-community-adapters/ioBroker.samsung_tizen/blob/master/README.md",

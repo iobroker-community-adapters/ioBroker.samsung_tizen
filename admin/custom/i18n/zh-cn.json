@@ -73,5 +73,14 @@
     "custom_samsung_setup_err_unreachable": "电视无响应。是否已开启并位于同一网络？",
     "custom_samsung_setup_err_no_token": "电视接受了连接但未发送令牌。请重试；如果再次发生，请在电视的设备连接管理器中删除“ioBroker”。",
     "custom_samsung_setup_err_unknown": "电视返回了意外的响应",
-    "custom_samsung_apps_reload": "查找电视上的应用"
+    "custom_samsung_apps_reload": "查找电视上的应用",
+    "custom_samsung_wc_name": "电视遥控器",
+    "custom_samsung_wc_description": "用于实例所连接的三星电视的遥控器：按键、应用和场景",
+    "custom_samsung_wc_instance": "实例",
+    "custom_samsung_wc_media": "媒体按键",
+    "custom_samsung_wc_apps": "应用",
+    "custom_samsung_wc_scenes": "场景",
+    "custom_samsung_wc_look": "外观",
+    "custom_samsung_wc_look_dark": "深色遥控器",
+    "custom_samsung_wc_look_theme": "页面颜色"
 }

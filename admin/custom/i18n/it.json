@@ -73,5 +73,14 @@
     "custom_samsung_setup_err_unreachable": "Il televisore non risponde. È acceso e nella stessa rete?",
     "custom_samsung_setup_err_no_token": "Il televisore ha accettato la connessione ma non ha inviato il token. Riprova; se succede ancora, elimina \"ioBroker\" nella gestione connessione dispositivi.",
     "custom_samsung_setup_err_unknown": "Risposta inattesa del televisore",
-    "custom_samsung_apps_reload": "Cerca app sul televisore"
+    "custom_samsung_apps_reload": "Cerca app sul televisore",
+    "custom_samsung_wc_name": "Telecomando TV",
+    "custom_samsung_wc_description": "Telecomando per il televisore Samsung di un'istanza: tasti, app e scene",
+    "custom_samsung_wc_instance": "Istanza",
+    "custom_samsung_wc_media": "Tasti multimediali",
+    "custom_samsung_wc_apps": "App",
+    "custom_samsung_wc_scenes": "Scene",
+    "custom_samsung_wc_look": "Aspetto",
+    "custom_samsung_wc_look_dark": "Telecomando scuro",
+    "custom_samsung_wc_look_theme": "Colori della pagina"
 }

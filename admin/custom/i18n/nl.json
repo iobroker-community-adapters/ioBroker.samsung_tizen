@@ -73,5 +73,14 @@
     "custom_samsung_setup_err_unreachable": "De tv antwoordt niet. Staat hij aan en zit hij in hetzelfde netwerk?",
     "custom_samsung_setup_err_no_token": "De tv heeft de verbinding geaccepteerd maar geen token gestuurd. Probeer het opnieuw; gebeurt het weer, verwijder dan \"ioBroker\" in het apparaatverbindingsbeheer.",
     "custom_samsung_setup_err_unknown": "Onverwacht antwoord van de tv",
-    "custom_samsung_apps_reload": "Apps op de tv zoeken"
+    "custom_samsung_apps_reload": "Apps op de tv zoeken",
+    "custom_samsung_wc_name": "Afstandsbediening tv",
+    "custom_samsung_wc_description": "Afstandsbediening voor de Samsung-tv van een instantie: toetsen, apps en scènes",
+    "custom_samsung_wc_instance": "Instantie",
+    "custom_samsung_wc_media": "Mediatoetsen",
+    "custom_samsung_wc_apps": "Apps",
+    "custom_samsung_wc_scenes": "Scènes",
+    "custom_samsung_wc_look": "Uiterlijk",
+    "custom_samsung_wc_look_dark": "Donkere afstandsbediening",
+    "custom_samsung_wc_look_theme": "Kleuren van de pagina"
 }
