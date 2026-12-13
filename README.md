@@ -120,6 +120,9 @@ The tab "Remote control" of the settings shows a remote control: power, Wake-on-
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (Gaspode69) Added Amazon Music to the known Samsung TV apps
+
 ### 2.2.1 (2026-12-04)
 - (GermanBluefox) The port of the TV (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
 - (Gaspode69) Fixed app discovery on TVs that cannot handle concurrent REST requests
