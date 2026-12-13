@@ -531,19 +531,16 @@ class SamsungTizen extends Adapter {
             native: {},
         });
 
-        this.pollingTimer =
-            this.setInterval(() => void this.getPowerStateInstant(), parseFloat(this.config.pollingInterval) * 1_000) ??
-            null;
+        const poll = (): void =>
+            void this.getPowerStateInstant().catch((e: unknown) => this.log.warn(`powerOn: ${(e as Error).message}`));
+        // ask at once, not only after the first interval
+        poll();
+        this.pollingTimer = this.setInterval(poll, parseFloat(this.config.pollingInterval) * 1_000) ?? null;
     }
 
-    /** Check whether the polling port answers and write the result to `powerOn` */
+    /** Ask the TV whether it is on and write the result to `powerOn` */
     private async getPowerStateInstant(): Promise<boolean> {
-        // `is-port-reachable` is an ESM only package and cannot be `require`d from this CommonJS build
-        const { default: isPortReachable } = await import('is-port-reachable');
-
-        const response = await isPortReachable(parseFloat(this.config.pollingPort), {
-            host: this.config.ipAddress,
-        });
+        const response = await this.readPowerState();
 
         try {
             await this.setState('powerOn', response, true);
@@ -552,6 +549,23 @@ class SamsungTizen extends Adapter {
         }
 
         return response;
+    }
+
+    /**
+     * Newer TVs report `PowerState` (`on` or `standby`) in `GET :8001/api/v2/`. That API still answers in the
+     * network standby, so only this field tells on from standby - and many of these TVs do not open the polling
+     * port at all. Older models without the field are asked as before: does the polling port answer?
+     */
+    private async readPowerState(): Promise<boolean> {
+        const info = HOST_PATTERN.test(this.config.ipAddress) ? await readDeviceInfo(this.config.ipAddress) : null;
+        if (info?.powerState) {
+            return info.powerState === 'on';
+        }
+
+        // `is-port-reachable` is an ESM only package and cannot be `require`d from this CommonJS build
+        const { default: isPortReachable } = await import('is-port-reachable');
+
+        return isPortReachable(parseFloat(this.config.pollingPort), { host: this.config.ipAddress });
     }
 
     /**
