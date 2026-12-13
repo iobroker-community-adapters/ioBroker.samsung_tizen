@@ -123,6 +123,7 @@ The tab "Remote control" of the settings shows a remote control: power, Wake-on-
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (Gaspode69) Added Amazon Music to the known Samsung TV apps
 - (GermanBluefox) Fixed: `powerOn` stayed `false` on TVs that do not open the polling port; the power state is now read from the REST API of the TV (`PowerState`) and the polling port is only checked for older TVs. The state is also asked right at the start of the instance (#348)
 
 ### 2.2.1 (2026-12-04)
