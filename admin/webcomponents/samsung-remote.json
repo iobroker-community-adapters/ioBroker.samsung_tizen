@@ -1,0 +1,161 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ioBroker/web-components/main/schemas/manifest.json",
+    "manifestVersion": 1,
+    "tag": "iob-samsung-tizen-remote",
+    "name": {
+        "en": "TV remote control",
+        "de": "TV-Fernbedienung",
+        "ru": "Пульт ДУ телевизора",
+        "pt": "Controlo remoto da TV",
+        "nl": "Afstandsbediening tv",
+        "fr": "Télécommande TV",
+        "it": "Telecomando TV",
+        "es": "Mando a distancia de la TV",
+        "pl": "Pilot do telewizora",
+        "uk": "Пульт керування телевізором",
+        "zh-cn": "电视遥控器"
+    },
+    "description": {
+        "en": "Remote control for the Samsung TV of an instance: keys, apps and scenes",
+        "de": "Fernbedienung für den Samsung-Fernseher einer Instanz: Tasten, Apps und Szenen",
+        "ru": "Пульт для телевизора Samsung экземпляра: кнопки, приложения и сцены",
+        "pt": "Controlo remoto para a TV Samsung de uma instância: teclas, aplicações e cenas",
+        "nl": "Afstandsbediening voor de Samsung-tv van een instantie: toetsen, apps en scènes",
+        "fr": "Télécommande pour le téléviseur Samsung d'une instance : touches, applications et scènes",
+        "it": "Telecomando per il televisore Samsung di un'istanza: tasti, app e scene",
+        "es": "Mando a distancia para el televisor Samsung de una instancia: teclas, aplicaciones y escenas",
+        "pl": "Pilot do telewizora Samsung instancji: przyciski, aplikacje i sceny",
+        "uk": "Пульт для телевізора Samsung екземпляра: кнопки, застосунки та сцени",
+        "zh-cn": "用于实例所连接的三星电视的遥控器：按键、应用和场景"
+    },
+    "icon": "../samsung.png",
+    "module": "samsung-remote.js",
+    "size": {
+        "width": 280,
+        "height": 780
+    },
+    "settings": {
+        "type": "panel",
+        "items": {
+            "instance": {
+                "type": "instance",
+                "adapter": "samsung_tizen",
+                "label": {
+                    "en": "Instance",
+                    "de": "Instanz",
+                    "ru": "Экземпляр",
+                    "pt": "Instância",
+                    "nl": "Instantie",
+                    "fr": "Instance",
+                    "it": "Istanza",
+                    "es": "Instancia",
+                    "pl": "Instancja",
+                    "uk": "Екземпляр",
+                    "zh-cn": "实例"
+                }
+            },
+            "look": {
+                "type": "select",
+                "label": {
+                    "en": "Look",
+                    "de": "Aussehen",
+                    "ru": "Оформление",
+                    "pt": "Aspeto",
+                    "nl": "Uiterlijk",
+                    "fr": "Apparence",
+                    "it": "Aspetto",
+                    "es": "Aspecto",
+                    "pl": "Wygląd",
+                    "uk": "Вигляд",
+                    "zh-cn": "外观"
+                },
+                "default": "dark",
+                "options": [
+                    {
+                        "value": "dark",
+                        "label": {
+                            "en": "Dark remote",
+                            "de": "Dunkle Fernbedienung",
+                            "ru": "Тёмный пульт",
+                            "pt": "Controlo escuro",
+                            "nl": "Donkere afstandsbediening",
+                            "fr": "Télécommande sombre",
+                            "it": "Telecomando scuro",
+                            "es": "Mando oscuro",
+                            "pl": "Ciemny pilot",
+                            "uk": "Темний пульт",
+                            "zh-cn": "深色遥控器"
+                        }
+                    },
+                    {
+                        "value": "theme",
+                        "label": {
+                            "en": "Colors of the page",
+                            "de": "Farben der Seite",
+                            "ru": "Цвета страницы",
+                            "pt": "Cores da página",
+                            "nl": "Kleuren van de pagina",
+                            "fr": "Couleurs de la page",
+                            "it": "Colori della pagina",
+                            "es": "Colores de la página",
+                            "pl": "Kolory strony",
+                            "uk": "Кольори сторінки",
+                            "zh-cn": "页面颜色"
+                        }
+                    }
+                ]
+            },
+            "media": {
+                "type": "checkbox",
+                "label": {
+                    "en": "Media keys",
+                    "de": "Medientasten",
+                    "ru": "Кнопки воспроизведения",
+                    "pt": "Teclas multimédia",
+                    "nl": "Mediatoetsen",
+                    "fr": "Touches multimédia",
+                    "it": "Tasti multimediali",
+                    "es": "Teclas multimedia",
+                    "pl": "Przyciski multimedialne",
+                    "uk": "Кнопки відтворення",
+                    "zh-cn": "媒体按键"
+                },
+                "default": true
+            },
+            "apps": {
+                "type": "checkbox",
+                "label": {
+                    "en": "Apps",
+                    "de": "Apps",
+                    "ru": "Приложения",
+                    "pt": "Aplicações",
+                    "nl": "Apps",
+                    "fr": "Applications",
+                    "it": "App",
+                    "es": "Aplicaciones",
+                    "pl": "Aplikacje",
+                    "uk": "Застосунки",
+                    "zh-cn": "应用"
+                },
+                "default": true
+            },
+            "scenes": {
+                "type": "checkbox",
+                "label": {
+                    "en": "Scenes",
+                    "de": "Szenen",
+                    "ru": "Сцены",
+                    "pt": "Cenas",
+                    "nl": "Scènes",
+                    "fr": "Scènes",
+                    "it": "Scene",
+                    "es": "Escenas",
+                    "pl": "Sceny",
+                    "uk": "Сцени",
+                    "zh-cn": "场景"
+                },
+                "default": true
+            }
+        }
+    }
+}

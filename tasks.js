@@ -1,3 +1,4 @@
+const { execSync } = require('node:child_process');
 const { deleteFoldersRecursive, buildReact, copyFiles, npmInstall } = require('@iobroker/build-tools');
 
 function buildAdmin() {
@@ -6,7 +7,18 @@ function buildAdmin() {
 
 function cleanAdmin() {
     deleteFoldersRecursive(`${__dirname}/admin/custom`);
+    deleteFoldersRecursive(`${__dirname}/admin/webcomponents`);
     deleteFoldersRecursive(`${__dirname}/src-admin/build`);
+}
+
+// The web component <iob-samsung-tizen-remote> (src-admin/src/webcomponent): written straight into
+// admin/webcomponents/, then its short form into `common.webComponents` of io-package.json
+function buildWebComponent() {
+    execSync('npx vite build -c vite.webcomponent.config.mts', { cwd: `${__dirname}/src-admin`, stdio: 'inherit' });
+    execSync(`node src-admin/node_modules/@iobroker/web-components/build/bin.js sync-io-package .`, {
+        cwd: __dirname,
+        stdio: 'inherit',
+    });
 }
 
 // `mf-manifest.json` is copied on purpose: admin fetches it next to the remote entry to decide
@@ -24,10 +36,13 @@ if (process.argv.includes('--admin-0-clean')) {
     buildAdmin().catch(e => console.error(e));
 } else if (process.argv.includes('--admin-3-copy')) {
     copyAllAdminFiles();
+} else if (process.argv.includes('--webcomponent')) {
+    buildWebComponent();
 } else {
     cleanAdmin();
     npmInstall(`${__dirname}/src-admin/`)
         .then(() => buildAdmin())
         .then(() => copyAllAdminFiles())
+        .then(() => buildWebComponent())
         .catch(e => console.error(e));
 }

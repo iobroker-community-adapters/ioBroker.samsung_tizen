@@ -73,5 +73,14 @@
     "custom_samsung_setup_err_unreachable": "A TV não responde. Está ligada e na mesma rede?",
     "custom_samsung_setup_err_no_token": "A TV aceitou a conexão, mas não enviou token. Tente novamente; se continuar, exclua \"ioBroker\" no gerenciador de conexão da TV.",
     "custom_samsung_setup_err_unknown": "Resposta inesperada da TV",
-    "custom_samsung_apps_reload": "Procurar apps na TV"
+    "custom_samsung_apps_reload": "Procurar apps na TV",
+    "custom_samsung_wc_name": "Controlo remoto da TV",
+    "custom_samsung_wc_description": "Controlo remoto para a TV Samsung de uma instância: teclas, aplicações e cenas",
+    "custom_samsung_wc_instance": "Instância",
+    "custom_samsung_wc_media": "Teclas multimédia",
+    "custom_samsung_wc_apps": "Aplicações",
+    "custom_samsung_wc_scenes": "Cenas",
+    "custom_samsung_wc_look": "Aspeto",
+    "custom_samsung_wc_look_dark": "Controlo escuro",
+    "custom_samsung_wc_look_theme": "Cores da página"
 }

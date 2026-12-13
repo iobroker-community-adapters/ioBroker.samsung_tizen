@@ -112,7 +112,16 @@ The tab "Scenes" holds a table of named sequences, e.g. `SceneYouTube`: `HOME, Y
 ### 2.3. Remote control tab
 The tab "Remote control" of the settings shows a remote control: power, Wake-on-LAN, source, menu, info, the arrow keys with OK, back, home, mute, volume and channel rockers, the playback keys and a button for every known app installed on the TV (YouTube, Netflix, Disney+, Prime Video, ...). Click it and the arrow keys, Enter, Backspace, + and - of the keyboard work as well. A LED shows the power state if the power state polling is on. The keys go through the running instance with the saved configuration, so save first after changing the IP address or the token. A key that does not reach the TV shows the error below the remote. The tab needs admin 8 or newer.
 
-### 2.4. Messages for scripts and AI agents
+### 2.4. Remote control as web component
+The same remote control is a web component (`<iob-samsung-tizen-remote>`, [`@iobroker/web-components`](https://github.com/ioBroker/web-components)) that hosts like Aura, vis-2 or the device manager can show. In Aura it is in the dialog **New widget** under **More widgets** as **TV remote control**. Its settings:
+
+- **Instance**: the instance of the TV (`samsung_tizen.0` if empty)
+- **Look**: the dark remote of the settings tab, or the colors of the page
+- **Media keys**, **Apps**, **Scenes**: show or hide these parts
+
+The remote scales with the size of the widget. It talks to the instance only, like the tab: the instance must run, the LED needs the power state polling. A key that does not reach the TV shows the error for a few seconds.
+
+### 2.5. Messages for scripts and AI agents
 `sendTo('samsung_tizen.0', 'help', {})` answers a description of the messages and states of the adapter for AI agents (e.g. ioBroker.pi-agent) and script authors: `{ help, commands }`, where `commands` lists every message with `write` (whether it changes something). Scripts can use `apps` (the known apps installed on the TV), `launchApp` (`{ app: 'YOUTUBE' }`), `remote` (`{ key: 'KEY_HOME' }`), `wake`, `scenes` and `runScene` (`{ scene: '<id>' }`).
 
 ## Changelog
@@ -120,6 +129,9 @@ The tab "Remote control" of the settings shows a remote control: power, Wake-on-
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (GermanBluefox) Added: the remote control is also a web component (`<iob-samsung-tizen-remote>`) for Aura, vis-2 and the device manager, with the instance, the look and which parts to show as settings (#332)
+
 ### 2.2.1 (2026-12-04)
 - (GermanBluefox) The port of the TV (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
 - (Gaspode69) Fixed app discovery on TVs that cannot handle concurrent REST requests

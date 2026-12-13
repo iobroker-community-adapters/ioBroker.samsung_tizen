@@ -73,5 +73,14 @@
     "custom_samsung_setup_err_unreachable": "The TV does not answer. Is it switched on and in the same network?",
     "custom_samsung_setup_err_no_token": "The TV accepted the connection but sent no token. Try again; if it keeps happening, delete \"ioBroker\" in the device connection manager of the TV.",
     "custom_samsung_setup_err_unknown": "Unexpected answer of the TV",
-    "custom_samsung_apps_reload": "Find apps on the TV"
+    "custom_samsung_apps_reload": "Find apps on the TV",
+    "custom_samsung_wc_name": "TV remote control",
+    "custom_samsung_wc_description": "Remote control for the Samsung TV of an instance: keys, apps and scenes",
+    "custom_samsung_wc_instance": "Instance",
+    "custom_samsung_wc_media": "Media keys",
+    "custom_samsung_wc_apps": "Apps",
+    "custom_samsung_wc_scenes": "Scenes",
+    "custom_samsung_wc_look": "Look",
+    "custom_samsung_wc_look_dark": "Dark remote",
+    "custom_samsung_wc_look_theme": "Colors of the page"
 }

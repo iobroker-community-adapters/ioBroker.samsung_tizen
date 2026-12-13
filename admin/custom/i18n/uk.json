@@ -73,5 +73,14 @@
     "custom_samsung_setup_err_unreachable": "Телевізор не відповідає. Він увімкнений і в тій самій мережі?",
     "custom_samsung_setup_err_no_token": "Телевізор прийняв підключення, але не надіслав токен. Спробуйте знову; якщо повториться, видаліть «ioBroker» у диспетчері підключення пристроїв.",
     "custom_samsung_setup_err_unknown": "Неочікувана відповідь телевізора",
-    "custom_samsung_apps_reload": "Знайти застосунки на телевізорі"
+    "custom_samsung_apps_reload": "Знайти застосунки на телевізорі",
+    "custom_samsung_wc_name": "Пульт керування телевізором",
+    "custom_samsung_wc_description": "Пульт для телевізора Samsung екземпляра: кнопки, застосунки та сцени",
+    "custom_samsung_wc_instance": "Екземпляр",
+    "custom_samsung_wc_media": "Кнопки відтворення",
+    "custom_samsung_wc_apps": "Застосунки",
+    "custom_samsung_wc_scenes": "Сцени",
+    "custom_samsung_wc_look": "Вигляд",
+    "custom_samsung_wc_look_dark": "Темний пульт",
+    "custom_samsung_wc_look_theme": "Кольори сторінки"
 }

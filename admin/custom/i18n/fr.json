@@ -73,5 +73,14 @@
     "custom_samsung_setup_err_unreachable": "Le téléviseur ne répond pas. Est-il allumé et dans le même réseau ?",
     "custom_samsung_setup_err_no_token": "Le téléviseur a accepté la connexion mais n'a pas envoyé de jeton. Réessayez ; si cela se reproduit, supprimez « ioBroker » dans le gestionnaire de connexion.",
     "custom_samsung_setup_err_unknown": "Réponse inattendue du téléviseur",
-    "custom_samsung_apps_reload": "Rechercher les applications du téléviseur"
+    "custom_samsung_apps_reload": "Rechercher les applications du téléviseur",
+    "custom_samsung_wc_name": "Télécommande TV",
+    "custom_samsung_wc_description": "Télécommande pour le téléviseur Samsung d'une instance : touches, applications et scènes",
+    "custom_samsung_wc_instance": "Instance",
+    "custom_samsung_wc_media": "Touches multimédia",
+    "custom_samsung_wc_apps": "Applications",
+    "custom_samsung_wc_scenes": "Scènes",
+    "custom_samsung_wc_look": "Apparence",
+    "custom_samsung_wc_look_dark": "Télécommande sombre",
+    "custom_samsung_wc_look_theme": "Couleurs de la page"
 }
