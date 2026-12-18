@@ -405,6 +405,17 @@ class SamsungTizen extends Adapter {
     }
 
     private async onReady(): Promise<void> {
+        // real channels, so that the folders can be assigned to rooms and functions
+        const channels: Record<string, string> = {
+            control: 'Remote control keys',
+            command: 'Key sequences',
+            apps: 'Apps',
+            config: 'Configuration',
+        };
+        for (const [id, name] of Object.entries(channels)) {
+            await this.extendObject(id, { type: 'channel', common: { name }, native: {} });
+        }
+
         for (const entry of keys) {
             await this.setObject(entry.object, {
                 type: 'state',
