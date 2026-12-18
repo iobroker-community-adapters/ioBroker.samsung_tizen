@@ -117,6 +117,9 @@ The tab "Remote control" of the settings shows a remote control: power, Wake-on-
 ### 2.4. Messages for scripts and AI agents
 `sendTo('samsung_tizen.0', 'help', {})` answers a description of the messages and states of the adapter for AI agents (e.g. ioBroker.pi-agent) and script authors: `{ help, commands }`, where `commands` lists every message with `write` (whether it changes something). Scripts can use `apps` (the known apps installed on the TV), `launchApp` (`{ app: 'YOUTUBE' }`), `remote` (`{ key: 'KEY_HOME' }`), `wake`, `scenes` and `runScene` (`{ scene: '<id>' }`).
 
+### 2.5. States
+The states are grouped in the channels `control` (remote control keys), `command` (key sequences), `apps` (installed apps), `config` (token) and `scenes`. A whole channel, e.g. `samsung_tizen.0.control`, can be assigned to a room or a function.
+
 ## Changelog
 <!--
 	Placeholder for the next version (at the beginning of the line):
@@ -125,6 +128,7 @@ The tab "Remote control" of the settings shows a remote control: power, Wake-on-
 ### **WORK IN PROGRESS**
 - (Gaspode69) Added Amazon Music to the known Samsung TV apps
 - (GermanBluefox) Fixed: `powerOn` stayed `false` on TVs that do not open the polling port; the power state is now read from the REST API of the TV (`PowerState`) and the polling port is only checked for older TVs. The state is also asked right at the start of the instance (#348)
+- (GermanBluefox) The folders control, command, apps and config are now created as channels, so they can be assigned to rooms and functions (#349)
 
 ### 2.2.1 (2026-12-04)
 - (GermanBluefox) The port of the TV (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
