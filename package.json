@@ -25,7 +25,7 @@
     "node": ">=22.19.0"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "is-port-reachable": "^4.0.0",
     "wake_on_lan": "^1.0.0",
     "ws": "^8.23.0"
