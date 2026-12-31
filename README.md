@@ -126,6 +126,7 @@ The states are grouped in the channels `control` (remote control keys), `command
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 - (Gaspode69) Added Amazon Music to the known Samsung TV apps
 - (GermanBluefox) Fixed: `powerOn` stayed `false` on TVs that do not open the polling port; the power state is now read from the REST API of the TV (`PowerState`) and the polling port is only checked for older TVs. The state is also asked right at the start of the instance (#348)
 - (GermanBluefox) The folders control, command, apps and config are now created as channels, so they can be assigned to rooms and functions (#349)
